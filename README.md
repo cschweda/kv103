@@ -1,6 +1,6 @@
-![KV103 — Classic Rock Radio](public/og-image.png)
+![KV103 — Classic Rock Radio Simulator](public/og-image.png)
 
-# KV103 — Classic Rock Radio
+# KV103 — Classic Rock Radio Simulator
 
 **A 1980s small-town radio station simulator for the browser.**
 
