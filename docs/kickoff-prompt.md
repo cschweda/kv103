@@ -84,7 +84,9 @@ the room on top of this engine, so get the engine's shape right.
 
 5. **Accessibility from day one**
    - Every control has an accessible name and value; pots are sliders with
-     arrow-key control; ON/CUE keys are toggle buttons with aria-pressed.
+     arrow-key control, and the cue detent is announced as part of the
+     pot's value ("Turntable 1, cue"). The mic toggle is a switch
+     (role="switch", aria-checked) that also announces "On air"/"Off air".
    - A polite live region announces deck state changes ("Cart 1 ready").
    - Full keyboard operation; document the key map in the README.
 
@@ -109,8 +111,10 @@ relaunching offers to recover the tape.
 - Keep the engine free of Vue imports so it can be tested and reused.
 - Small commits with clear messages. Do NOT add Claude as a co-author:
   no "Co-Authored-By" lines and no session trailers in commit messages.
-- Write a short README: setup, run, browser support (Chrome/Edge primary;
-  Firefox/Safari degraded), key map.
+- The README already exists (project overview, status, og:image). Update
+  it rather than replacing it: add setup/run commands, browser support
+  (Chrome/Edge primary; Firefox/Safari degraded) and the key map, and
+  move the Status section to "Phase 1 in progress".
 
 ## Before you start
 
