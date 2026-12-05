@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<clipPath id="sun"><circle cx="890" cy="430" r="250"/></clipPath>
+<clipPath id="sky"><rect x="0" y="0" width="1200" height="430"/></clipPath>
+</defs>
+<rect width="1200" height="630" fill="#16122c"/>
+<g fill="#f3e6c8" opacity="0.55"><circle cx="120" cy="60" r="1.6"/><circle cx="260" cy="110" r="1.2"/><circle cx="420" cy="48" r="1.4"/><circle cx="560" cy="130" r="1.1"/><circle cx="640" cy="40" r="1.5"/><circle cx="1110" cy="70" r="1.3"/><circle cx="1160" cy="190" r="1.1"/><circle cx="60" cy="210" r="1.2"/><circle cx="340" cy="20" r="1"/><circle cx="1050" cy="25" r="1.2"/></g>
+<g clip-path="url(#sky)"><g clip-path="url(#sun)">
+<rect x="600" y="170" width="600" height="80" fill="#ffd23f"/>
+<rect x="600" y="250" width="600" height="55" fill="#ffab2e"/>
+<rect x="600" y="305" width="600" height="45" fill="#ff7a2a"/>
+<rect x="600" y="350" width="600" height="40" fill="#ef4a35"/>
+<rect x="600" y="390" width="600" height="40" fill="#c71f5e"/>
+<g fill="#16122c"><rect x="600" y="296" width="600" height="5"/><rect x="600" y="338" width="600" height="8"/><rect x="600" y="372" width="600" height="11"/><rect x="600" y="400" width="600" height="14"/></g>
+</g></g>
+<rect x="0" y="430" width="1200" height="200" fill="#0e0b1f"/>
+<g fill="#ff7a2a"><rect x="760" y="446" width="260" height="4" opacity="0.8"/><rect x="790" y="462" width="200" height="4" fill="#ef4a35" opacity="0.7"/><rect x="815" y="478" width="150" height="3" fill="#c71f5e" opacity="0.65"/><rect x="840" y="492" width="100" height="3" fill="#c71f5e" opacity="0.5"/><rect x="860" y="505" width="60" height="2" fill="#c71f5e" opacity="0.4"/></g>
+<path d="M600 432 L700 424 L760 430 L820 422 L1200 428 L1200 436 L600 436 Z" fill="#0e0b1f"/>
+<g stroke="#0e0b1f" stroke-width="5" fill="none" stroke-linejoin="round">
+<path d="M890 150 L858 432 M890 150 L922 432"/>
+<path d="M884 200 L896 200 M878 250 L902 250 M872 300 L908 300 M866 350 L914 350 M861 400 L919 400"/>
+<path d="M884 200 L902 250 L872 300 L914 350 L861 400 M896 200 L878 250 L908 300 L866 350 L919 400"/>
+</g>
+<circle cx="890" cy="146" r="16" fill="#ff3b30" opacity="0.25"/><circle cx="890" cy="146" r="7" fill="#ff3b30"/>
+<g stroke="#f3e6c8" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9">
+<path d="M935 116 A55 55 0 0 1 935 176"/><path d="M962 94 A85 85 0 0 1 962 198"/><path d="M990 72 A115 115 0 0 1 990 220"/>
+<path d="M845 116 A55 55 0 0 0 845 176"/><path d="M818 94 A85 85 0 0 0 818 198"/><path d="M790 72 A115 115 0 0 0 790 220"/>
+</g>
+<g transform="translate(70 330) skewX(-11)" style="font-family:Anton;font-size:236px">
+<text x="14" y="14" fill="#7a1238">KV103</text>
+<text x="12" y="12" fill="#a8183f">KV103</text>
+<text x="10" y="10" fill="#c71f5e">KV103</text>
+<text x="8" y="8" fill="#ef4a35">KV103</text>
+<text x="6" y="6" fill="#ef4a35">KV103</text>
+<text x="4" y="4" fill="#ff7a2a">KV103</text>
+<text x="2" y="2" fill="#ff7a2a">KV103</text>
+<text x="0" y="0" fill="#fff4dc" stroke="#16122c" stroke-width="2">KV103</text>
+</g>
+<g transform="translate(78 108) skewX(-11)">
+<rect x="0" y="-34" width="118" height="44" rx="6" fill="#ffd23f"/>
+<text x="59" y="0" text-anchor="middle" style="font-family:Archivo Black;font-size:30px" fill="#16122c">FM</text>
+</g>
+<text x="214" y="102" style="font-family:Archivo Black;font-size:26px;letter-spacing:3px" fill="#ffd23f" transform="skewX(-11) translate(19 0)">103.3 STEREO</text>
+<text x="86" y="398" style="font-family:Archivo Black;font-size:38px;letter-spacing:3.5px" fill="#ffd23f">CLASSIC ROCK RADIO</text>
+<g fill="#ffd23f"><rect x="0" y="560" width="1200" height="9"/></g><rect x="0" y="573" width="1200" height="9" fill="#ff7a2a"/><rect x="0" y="586" width="1200" height="9" fill="#ef4a35"/><rect x="0" y="599" width="1200" height="9" fill="#c71f5e"/>
+<text x="88" y="468" style="font-family:Anton;font-size:32px;letter-spacing:7px" fill="#f3e6c8" opacity="0.88">KVCA · CANTON, MISSOURI</text>
+<text x="88" y="528" style="font-family:Archivo Black;font-size:22px;letter-spacing:2px" fill="#f3e6c8" opacity="0.55">ON THE RIVER SINCE 1982</text>
+<text x="1112" y="536" text-anchor="end" style="font-family:Anton;font-size:30px;letter-spacing:3px" fill="#f3e6c8" opacity="0.75">KV103.COM</text>
+</svg>
